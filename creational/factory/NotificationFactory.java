@@ -4,7 +4,7 @@ public class NotificationFactory {
 
     public static Notification createNotification(NotificationType notificationType){
         if(notificationType == NotificationType.PUSH){
-            return new EmailNotification();
+            return new PushNotification();
         }
         else if (notificationType == NotificationType.EMAIL) {
             return new EmailNotification();
