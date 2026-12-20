@@ -2,11 +2,11 @@ package creational.builder;
 
 public class Car {
 
-    private String engine;
-    private boolean sunroof;
-    private String colour;
-    private int seats;
-    private String transmission;
+    private final String engine;
+    private final boolean sunroof;
+    private final String colour;
+    private final int seats;
+    private final String transmission;
 
     private Car(CarBuilder builder) {
         this.engine = builder.engine;
@@ -18,15 +18,17 @@ public class Car {
 
     public static class CarBuilder {
 
-        private String engine;
-        private boolean sunroof;
-        private String colour;
-        private int seats;
-        private String transmission;
+        private final String engine;
+        private boolean sunroof = false; // default values
+        private String colour = "white";
+        private int seats = 5;
+        private String transmission = "manual";
 
-        public CarBuilder setEngine(String engine) {
+        public CarBuilder (String engine){
+            if(engine==null || engine.isBlank()){
+                throw new IllegalArgumentException("Engine is required");
+            }
             this.engine = engine;
-            return this;
         }
 
         public CarBuilder setSunroof(boolean sunroof) {
