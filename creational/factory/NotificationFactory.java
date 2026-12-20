@@ -12,7 +12,7 @@ public class NotificationFactory {
         else if (notificationType == NotificationType.SMS){
             return new SmsNotification();
         }
-        return null;
+        throw new IllegalArgumentException("Unsupported notification type: " + notificationType);
     }
 
 }
