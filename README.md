@@ -75,3 +75,9 @@ Encapsulates a request as an object, allowing it to be parameterized, queued, lo
 Adds responsibilities or behavior to an object dynamically by wrapping it with decorator objects.
 
 **Key idea:** Use composition and wrapping to extend behavior without modifying the original class.
+
+### Composite
+
+Composes objects into tree structures to represent part-whole hierarchies, allowing clients to treat individual objects and groups uniformly.
+
+**Key idea:** A composite IS-A component and HAS-A collection of components, enabling recursive composition.
