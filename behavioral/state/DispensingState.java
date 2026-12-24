@@ -1,8 +1,8 @@
 package behavioral.state;
 
-public class DispensingState implements VendingMachineState{
+class DispensingState implements VendingMachineState{
 
-    private VendingMachine vendingMachine;
+    private final VendingMachine vendingMachine;
 
     public DispensingState(VendingMachine vendingMachine){
         this.vendingMachine = vendingMachine;

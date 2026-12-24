@@ -1,8 +1,8 @@
 package behavioral.state;
 
-public class IdleState implements VendingMachineState{
+class IdleState implements VendingMachineState{
 
-    private VendingMachine vendingMachine;
+    private final VendingMachine vendingMachine;
 
     public IdleState (VendingMachine vendingMachine){
         this.vendingMachine = vendingMachine;
@@ -11,7 +11,7 @@ public class IdleState implements VendingMachineState{
     @Override
     public void insertMoney() {
         System.out.println("Money Inserted");
-        vendingMachine.setState(new HasMoney(vendingMachine));
+        vendingMachine.setState(new HasMoneyState(vendingMachine));
     }
 
     @Override

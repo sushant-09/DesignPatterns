@@ -1,5 +1,7 @@
 package behavioral.state;
 
+import java.util.Objects;
+
 public class VendingMachine {
 
     private VendingMachineState state;
@@ -8,8 +10,8 @@ public class VendingMachine {
         this.state = new IdleState(this);
     }
 
-    public void setState(VendingMachineState state){
-        this.state = state;
+    void setState(VendingMachineState state){
+        this.state = Objects.requireNonNull(state);
     }
 
     public void insertMoney(){

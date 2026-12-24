@@ -1,10 +1,10 @@
 package behavioral.state;
 
-public class HasMoney implements VendingMachineState {
+class HasMoneyState implements VendingMachineState {
 
-    private VendingMachine vendingMachine;
+    private final VendingMachine vendingMachine;
 
-    public HasMoney(VendingMachine vendingMachine){
+    public HasMoneyState(VendingMachine vendingMachine){
         this.vendingMachine = vendingMachine;
     }
     @Override
